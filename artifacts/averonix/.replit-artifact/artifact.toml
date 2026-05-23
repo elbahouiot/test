@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Averonix"
+version = "1.0.0"
+id = "artifacts/averonix"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18139
+
+[services.development]
+run = "pnpm --filter @workspace/averonix run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/averonix", "run", "build" ]
+publicDir = "artifacts/averonix/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18139"
+BASE_PATH = "/"
