@@ -2,7 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import {
   LayoutDashboard, FlaskConical, FileText, Layers, ShieldCheck,
   ScrollText, Building2, AlertTriangle, GitPullRequestArrow, CheckSquare,
-  Plug, Settings, ChevronDown, ShieldHalf,
+  Plug, Settings, ChevronDown,
 } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -50,9 +50,16 @@ export function Sidebar() {
   return (
     <aside className="flex h-screen w-64 shrink-0 flex-col bg-[var(--sidebar)] text-[var(--sidebar-foreground)]">
       <div className="flex h-16 items-center gap-2.5 px-5 border-b border-[var(--sidebar-border)]">
-        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--primary)] text-white">
-          <ShieldHalf className="h-4 w-4" />
-        </div>
+        <svg viewBox="0 0 112 100" width="38" height="34" xmlns="http://www.w3.org/2000/svg" fill="none" aria-label="Averonix" style={{ flexShrink: 0 }}>
+          <path d="M44 6 L82 20 L82 60 Q82 80 44 94 Q6 80 6 60 L6 20 Z" fill="#C560CC"/>
+          <g stroke="white" strokeWidth="6.5" strokeLinecap="round" fill="none">
+            <polyline points="21,76 44,24 67,76" strokeLinejoin="miter" strokeMiterlimit="12"/>
+            <line x1="31" y1="55" x2="57" y2="55"/>
+          </g>
+          <line x1="82" y1="38" x2="97" y2="38" stroke="#E8AEEF" strokeWidth="2" strokeLinecap="round"/>
+          <circle cx="103" cy="38" r="6" fill="none" stroke="#E8AEEF" strokeWidth="2"/>
+          <circle cx="103" cy="38" r="3" fill="#E8AEEF"/>
+        </svg>
         <div>
           <div className="text-sm font-semibold text-white leading-tight">Averonix</div>
           <div className="text-[10px] text-[#9C8FA8] leading-tight">Compliance Cloud</div>

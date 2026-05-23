@@ -34,6 +34,27 @@ export function Scene5() {
       />
 
       <div className="relative text-center">
+        <motion.div
+          className="mb-6 flex justify-center"
+          initial={{ opacity: 0, scale: 0.5, filter: 'blur(12px)' }}
+          animate={phase >= 1 ? { opacity: 1, scale: 1, filter: 'blur(0px)' } : { opacity: 0, scale: 0.5, filter: 'blur(12px)' }}
+          transition={{ type: 'spring', stiffness: 260, damping: 22, delay: 0.05 }}
+        >
+          <svg viewBox="0 0 88 100" style={{ width: '4.5vw', height: 'auto' }} xmlns="http://www.w3.org/2000/svg" fill="none" aria-label="Averonix">
+            <defs>
+              <linearGradient id="s5ShieldGrad" x1="6" y1="6" x2="82" y2="94" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#E08AE8"/>
+                <stop offset="100%" stopColor="#8B3A92"/>
+              </linearGradient>
+            </defs>
+            <path d="M44 6 L82 20 L82 60 Q82 80 44 94 Q6 80 6 60 L6 20 Z" fill="url(#s5ShieldGrad)"/>
+            <g stroke="white" strokeWidth="6.5" strokeLinecap="round" fill="none">
+              <polyline points="21,76 44,24 67,76" strokeLinejoin="miter" strokeMiterlimit="12"/>
+              <line x1="31" y1="55" x2="57" y2="55"/>
+            </g>
+          </svg>
+        </motion.div>
+
         <motion.p
           className="text-[1.2vw] tracking-[0.5em] uppercase mb-6"
           style={{ fontFamily: 'var(--font-mono)', color: 'var(--color-text-muted)' }}

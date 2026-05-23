@@ -1,6 +1,5 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Shield } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 
@@ -35,9 +34,13 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 rounded-md bg-primary flex items-center justify-center text-primary-foreground">
-            <Shield className="w-5 h-5" />
-          </div>
+          <svg viewBox="0 0 88 100" width="26" height="30" xmlns="http://www.w3.org/2000/svg" fill="none" aria-label="Averonix icon">
+            <path d="M44 6 L82 20 L82 60 Q82 80 44 94 Q6 80 6 60 L6 20 Z" fill="#C560CC"/>
+            <g stroke="white" strokeWidth="6.5" strokeLinecap="round" fill="none">
+              <polyline points="21,76 44,24 67,76" strokeLinejoin="miter" strokeMiterlimit="12"/>
+              <line x1="31" y1="55" x2="57" y2="55"/>
+            </g>
+          </svg>
           <span className="font-bold text-xl tracking-tight">Averonix</span>
         </Link>
 

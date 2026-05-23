@@ -1,3 +1,7 @@
-<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="180" height="180" rx="36" fill="#FF3C00"/>
+<svg viewBox="0 0 88 100" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M44 6 L82 20 L82 60 Q82 80 44 94 Q6 80 6 60 L6 20 Z" fill="#C560CC"/>
+  <g stroke="white" stroke-width="7" stroke-linecap="round" fill="none">
+    <polyline points="21,76 44,24 67,76" stroke-linejoin="miter" stroke-miterlimit="12"/>
+    <line x1="31" y1="55" x2="57" y2="55"/>
+  </g>
 </svg>
