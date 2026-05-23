@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as PreviewWebsiteRouteImport } from './routes/preview-website'
 import { Route as TestsRouteImport } from './routes/tests'
 import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as RequestDemoRouteImport } from './routes/request-demo'
@@ -37,6 +38,11 @@ import { Route as GapsIdRouteImport } from './routes/gaps.$id'
 import { Route as FrameworksIdRouteImport } from './routes/frameworks.$id'
 import { Route as ControlsIdRouteImport } from './routes/controls.$id'
 
+const PreviewWebsiteRoute = PreviewWebsiteRouteImport.update({
+  id: '/preview-website',
+  path: '/preview-website',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TestsRoute = TestsRouteImport.update({
   id: '/tests',
   path: '/tests',
@@ -175,6 +181,7 @@ const ControlsIdRoute = ControlsIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/preview-website': typeof PreviewWebsiteRoute
   '/demo-ready': typeof DemoReadyRoute
   '/login': typeof LoginRoute
   '/onboarding': typeof OnboardingRoute
@@ -204,6 +211,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/preview-website': typeof PreviewWebsiteRoute
   '/demo-ready': typeof DemoReadyRoute
   '/login': typeof LoginRoute
   '/onboarding': typeof OnboardingRoute
@@ -234,6 +242,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/preview-website': typeof PreviewWebsiteRoute
   '/demo-ready': typeof DemoReadyRoute
   '/login': typeof LoginRoute
   '/onboarding': typeof OnboardingRoute
@@ -265,6 +274,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/preview-website'
     | '/demo-ready'
     | '/login'
     | '/onboarding'
@@ -294,6 +304,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/preview-website'
     | '/demo-ready'
     | '/login'
     | '/onboarding'
@@ -323,6 +334,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/preview-website'
     | '/demo-ready'
     | '/login'
     | '/onboarding'
@@ -353,6 +365,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  PreviewWebsiteRoute: typeof PreviewWebsiteRoute
   DemoReadyRoute: typeof DemoReadyRoute
   LoginRoute: typeof LoginRoute
   OnboardingRoute: typeof OnboardingRoute
@@ -423,6 +436,13 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/preview-website': {
+      id: '/preview-website'
+      path: '/preview-website'
+      fullPath: '/preview-website'
+      preLoaderRoute: typeof PreviewWebsiteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo-ready': {
@@ -577,6 +597,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  PreviewWebsiteRoute: PreviewWebsiteRoute,
   DemoReadyRoute: DemoReadyRoute,
   LoginRoute: LoginRoute,
   OnboardingRoute: OnboardingRoute,

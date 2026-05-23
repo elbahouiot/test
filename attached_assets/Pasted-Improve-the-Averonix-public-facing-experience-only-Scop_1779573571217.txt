@@ -1,0 +1,582 @@
+Improve the Averonix public-facing experience only.
+
+Scope:
+- Website / Preview Website page
+- Animated product preview
+- Login page
+- Request Demo page if present
+- Demo Ready page if present
+- Onboarding flow
+
+Do NOT modify:
+- Dashboard pages
+- Overview
+- Controls
+- Gaps
+- Risks
+- Tasks
+- Reports
+- Assessments
+- Assessment engine
+- Data source logic
+- Active assessment data
+- Backend/API logic
+
+The dashboard is already good. Do not touch it.
+
+==================================================
+GOAL
+==================================================
+
+Make the public-facing Averonix experience feel premium, professional, and ready for presentation.
+
+Improve:
+1. Website / Preview Website visual design
+2. Animated product preview
+3. Login page
+4. Request Demo page
+5. Demo Ready page
+6. Onboarding flow
+
+The result should feel like a real B2B SaaS product website for Averonix.ma.
+
+==================================================
+BRAND IDENTITY
+==================================================
+
+Use Averonix identity:
+
+- Product: Averonix
+- Primary color: #C560CC
+- Dark purple / black accents
+- Clean white surfaces
+- Soft purple backgrounds
+- Premium cybersecurity compliance SaaS style
+- Modern, serious, elegant
+- Not childish
+- Not cartoonish
+- Not overloaded
+- Do not copy Vanta directly
+
+Use subtle visual effects:
+- soft purple glow
+- radial gradient backgrounds
+- elegant card shadows
+- smooth transitions
+- refined hover states
+
+Avoid:
+- hard purple blocks
+- ugly purple squares
+- excessive gradients
+- neon overload
+- glassmorphism everywhere
+- fake-looking dashboard mockups
+- random animation with no workflow
+
+==================================================
+PART 1 — WEBSITE / PREVIEW WEBSITE
+==================================================
+
+Route:
+- /preview-website
+
+This page should feel like a future Averonix.ma landing page.
+
+Do not make it look like a dashboard page.
+It should feel like a public website hero section.
+
+Improve the design with:
+
+Navbar:
+- Averonix logo
+- Product
+- Frameworks
+- How it works
+- Request demo
+- Login
+
+Hero section:
+Left side:
+- Small badge:
+  Compliance readiness platform
+- Headline:
+  Build your compliance command center with Averonix.
+- Subtitle:
+  Assess ISO 27001 readiness, track controls, identify evidence gaps, manage risks, and turn compliance work into clear remediation tasks.
+- CTA buttons:
+  Request demo
+  View product preview
+
+Right side:
+- Animated real dashboard preview
+- It must use real Averonix dashboard styling and active data
+- It must not look like an invented dashboard
+
+Below hero:
+Add simple sections:
+
+1. Problem section
+Title:
+Compliance work is still too fragmented.
+
+Cards:
+- Readiness is unclear
+- Evidence is scattered
+- Risks and tasks are hard to track
+
+2. Workflow section
+Title:
+From assessment to action.
+
+Flow:
+Assessment
+→ Controls
+→ Gaps
+→ Tasks
+→ Reports
+
+3. Features section
+Cards:
+- ISO 27001 Assessment Engine
+- Control Readiness Tracking
+- Evidence Gap Detection
+- Risk Register
+- Remediation Tasks
+- Readiness Reports
+
+4. Final CTA
+Title:
+Start building your compliance command center.
+
+Button:
+Request demo
+
+Footer:
+- Averonix
+- Product
+- Frameworks
+- Request Demo
+- Login
+- © Averonix
+
+==================================================
+PART 2 — ANIMATED PRODUCT PREVIEW
+==================================================
+
+Improve the animated preview so it feels like a real product tour, not random screenshots.
+
+Important:
+Do not create a fake dashboard.
+Do not invent random UI.
+The animation must visually match the real Averonix dashboard.
+
+Use real active data where possible:
+- @/data/active/controls
+- @/data/active/gaps
+- @/data/active/risks
+- @/data/active/tasks
+- @/data/active/frameworks
+- @/data/active/reports
+
+Do not import:
+- @/mocks/data
+- @/mocks/extras
+
+The animation should tell this workflow story:
+
+1. Overview
+Show readiness overview.
+Highlight ISO 27001 readiness.
+
+2. Assessment
+Cursor clicks assessment.
+Show ISO 27001 assessment page.
+
+3. Answer question
+Cursor selects an answer.
+Cursor selects evidence status.
+Show score/evidence update.
+
+4. Controls
+Show generated controls.
+Highlight one generated control row.
+
+5. Gaps
+Show evidence gap.
+Highlight missing evidence.
+
+6. Tasks
+Show remediation task.
+Highlight task card/checklist.
+
+7. Reports
+Show ISO 27001 readiness report.
+Highlight report summary.
+
+8. Return to Overview
+Zoom out to full dashboard.
+
+Animation requirements:
+- Cursor movement must be synchronized with screen changes
+- Cursor clicks first, then screen changes
+- Add click pulse
+- Active sidebar item should update
+- Highlight target with soft #C560CC glow
+- Use captions to explain each step
+- Use subtle zoom only
+- Keep dashboard context visible
+- Do not zoom aggressively
+- Loop smoothly
+
+Captions example:
+Step 1:
+“Start with readiness overview.”
+
+Step 2:
+“Answer assessment questions.”
+
+Step 3:
+“Assessment responses generate controls.”
+
+Step 4:
+“Missing evidence becomes a gap.”
+
+Step 5:
+“Gaps become remediation tasks.”
+
+Step 6:
+“Reports summarize readiness.”
+
+Remove any harsh purple square/block from the website.
+Use soft radial purple glow instead.
+
+==================================================
+PART 3 — LOGIN PAGE
+==================================================
+
+Improve the login page visually.
+
+Route:
+- /login
+
+Goal:
+Make it feel like a premium SaaS login page.
+
+Layout:
+- Split-screen layout
+- Left: Averonix brand panel
+- Right: login card
+
+Left side:
+- Averonix logo
+- Tagline:
+  Compliance readiness, simplified.
+- Short value text:
+  Track frameworks, controls, evidence gaps, risks, tasks, and reports from one workspace.
+- Small trust/value points:
+  Framework readiness
+  Evidence visibility
+  Remediation tracking
+
+Right side:
+- Clean white login card
+- Heading:
+  Welcome back
+- Subtitle:
+  Sign in to your Averonix workspace.
+- Email input
+- Password input
+- Button:
+  Sign in
+- Link:
+  Request demo
+- Secondary button:
+  Explore workspace
+
+Important:
+Do not overuse the word “demo”.
+Use:
+- Explore workspace
+- Workspace
+- Sample workspace only when necessary
+
+Avoid:
+- Demo demo demo
+- Fake data
+- Mock data
+
+==================================================
+PART 4 — REQUEST DEMO PAGE
+==================================================
+
+Route:
+- /request-demo
+
+Make it beautiful and logical.
+
+Purpose:
+This is not a payment page.
+This is not checkout.
+This is a SaaS demo request page.
+
+Design:
+- Two-column layout
+- Left: request form
+- Right: product value preview
+
+Form fields:
+- Full name
+- Work email
+- Company name
+- Company size
+- Role
+- Primary goal
+- Frameworks interested in
+
+Framework chips:
+- ISO 27001
+- NIST CSF
+- GDPR
+- Moroccan Law 09-08
+- SOC 2
+- ISO 27701
+
+Right side:
+Title:
+What your workspace includes
+
+Items:
+- ISO 27001 readiness overview
+- Generated controls
+- Evidence gap workflow
+- Risk and task tracking
+- Readiness reports
+
+CTA:
+Request demo
+
+After submit:
+Go to /demo-ready
+
+==================================================
+PART 5 — DEMO READY / WORKSPACE READY PAGE
+==================================================
+
+Route:
+- /demo-ready
+
+Reduce “demo” wording.
+
+Use:
+Title:
+Your workspace is ready
+
+Subtitle:
+We prepared a guided Averonix workspace to help you explore compliance readiness.
+
+Checklist:
+- Workspace prepared
+- Frameworks selected
+- Controls ready
+- Evidence workflow ready
+- Reports available
+
+Buttons:
+- Start onboarding
+- Back to login
+
+Do not use:
+- demo demo
+- fake
+- mock
+
+==================================================
+PART 6 — ONBOARDING FLOW
+==================================================
+
+Route:
+- /onboarding
+
+Make onboarding feel premium, smooth, and professional.
+
+Do not make it a boring form.
+
+Use 6 steps:
+
+1. Welcome
+Title:
+Welcome to Averonix
+Subtitle:
+Let’s configure your compliance command center.
+
+2. Workspace profile
+Fields:
+- Workspace name
+- Industry
+- Company size
+- Region
+- Time zone
+
+3. Compliance goals
+Selectable cards:
+- Prepare for ISO 27001
+- Reduce evidence gaps
+- Manage vendor risk
+- Track security controls
+- Generate executive reports
+- Improve audit readiness
+
+4. Frameworks
+Selectable cards:
+- ISO 27001
+- NIST CSF
+- GDPR
+- Moroccan Law 09-08
+- SOC 2
+- ISO 27701
+
+5. Data setup
+Use professional wording:
+- Use sample workspace data
+- Start with empty workspace
+- Begin with assessment
+- Connect integrations later
+
+Avoid excessive “demo” wording.
+
+6. Launch
+Title:
+Your Averonix workspace is ready.
+
+Checklist:
+- Workspace configured
+- Frameworks selected
+- Controls prepared
+- Evidence workflow ready
+- Reports available
+
+Button:
+Enter dashboard
+
+Design:
+- Smooth transitions
+- Progress indicator
+- Back / Continue buttons
+- Selectable cards
+- Soft purple accents
+- Premium white card design
+- Left brand panel or top visual panel
+- No heavy visual clutter
+
+==================================================
+LANGUAGE CONSISTENCY
+==================================================
+
+Use English for public UI labels.
+
+Do not mix French and English in buttons or labels.
+
+Good:
+- View dashboard
+- Request demo
+- Evidence
+- Readiness
+- Controls
+- Gaps
+- Tasks
+- Reports
+
+Bad:
+- Voir details
+- Evidence manquante
+- Gaps ouverts
+
+Raw assessment questions may remain in their original language if they come from raw files.
+But website/login/onboarding UI must be clean English.
+
+==================================================
+BUTTONS AND INTERACTIONS
+==================================================
+
+Every visible button must work.
+
+Buttons should:
+- navigate to a route
+- open a local UI state
+- show a professional toast
+- or clearly explain why the action is unavailable
+
+No dead buttons.
+
+CTA behavior:
+- Request demo -> /request-demo
+- View product preview -> /preview-website
+- View dashboard -> /overview or /
+- Explore workspace -> /onboarding
+- Start onboarding -> /onboarding
+- Enter dashboard -> /overview or /
+
+==================================================
+WHAT NOT TO TOUCH
+==================================================
+
+Do not modify:
+- Dashboard internal pages
+- Overview route
+- Controls route
+- Gaps route
+- Risks route
+- Tasks route
+- Reports route
+- Assessment engine
+- DATA_SOURCE
+- Active data layer
+- Backend/API
+- Raw assessment JSON files
+
+Only improve:
+- /preview-website
+- /login
+- /request-demo
+- /demo-ready
+- /onboarding
+- Animated product preview components
+
+==================================================
+EXPECTED RESULT
+==================================================
+
+The public-facing Averonix experience should feel like a real premium SaaS product:
+
+Website:
+Elegant, trustworthy, clear.
+
+Animation:
+Shows real product workflow:
+Assessment → Controls → Gaps → Tasks → Reports.
+
+Login:
+Professional and clean.
+
+Request Demo:
+Sales/demo oriented, not payment.
+
+Onboarding:
+Smooth, guided, premium.
+
+Dashboard:
+Untouched.
+
+After implementation, run:
+npx tsc --noEmit
+
+Then report:
+1. Website improved: yes/no
+2. Animation workflow improved: yes/no
+3. Login improved: yes/no
+4. Request demo improved: yes/no
+5. Onboarding improved: yes/no
+6. Dashboard untouched: yes/no
+7. Mock data used in active dashboard: yes/no
+8. Build status

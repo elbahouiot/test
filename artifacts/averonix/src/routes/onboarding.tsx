@@ -17,7 +17,7 @@ const STEP_META = [
   { n: 2, t: "Workspace", icon: Building2 },
   { n: 3, t: "Goals", icon: Target },
   { n: 4, t: "Frameworks", icon: Layers },
-  { n: 5, t: "Demo data", icon: Database },
+  { n: 5, t: "Setup", icon: Database },
   { n: 6, t: "Launch", icon: Rocket },
 ];
 
@@ -34,9 +34,9 @@ const FRAMEWORKS = [
   "SOC 2", "ISO 27701", "PCI-DSS 4.0", "AI Act",
 ];
 const DATA_OPTIONS = [
-  { id: "sample", t: "Use sample demo data", d: "Recommended. Populate the dashboard with realistic frameworks, controls, vendors, risks, gaps, and tasks." },
-  { id: "empty", t: "Start with empty workspace", d: "Build manually." },
-  { id: "assess", t: "Begin with assessment", d: "Answer control questions first." },
+  { id: "sample", t: "Use sample workspace data", d: "Recommended. Populate the workspace with realistic frameworks, controls, vendors, risks, gaps, and tasks." },
+  { id: "empty", t: "Start with empty workspace", d: "Build from scratch." },
+  { id: "assess", t: "Begin with assessment", d: "Answer control questions first to generate your initial controls." },
   { id: "later", t: "Connect integrations later", d: "Add Google Workspace, GitHub, AWS, and other tools later." },
 ];
 
@@ -77,7 +77,7 @@ function Onboarding() {
             })}
           </ol>
         </div>
-        <div className="relative text-[10px] text-white/30">© Averonix · Demo</div>
+        <div className="relative text-[10px] text-white/30">© Averonix</div>
       </aside>
 
       {/* Right content */}
@@ -120,7 +120,7 @@ function Onboarding() {
                   <div className="text-xs uppercase tracking-wider text-muted-foreground">Preview</div>
                   <div className="mt-2 font-semibold">{workspace.name}</div>
                   <div className="text-sm text-muted-foreground">{workspace.region} · {workspace.industry}</div>
-                  <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-[var(--primary-soft)] px-2 py-0.5 text-[11px] text-[var(--primary-dark)]"><Sparkles className="h-3 w-3" />Demo mode enabled</div>
+                  <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-[var(--primary-soft)] px-2 py-0.5 text-[11px] text-[var(--primary-dark)]"><Sparkles className="h-3 w-3" />Workspace configured</div>
                 </div>
               </div>
             )}

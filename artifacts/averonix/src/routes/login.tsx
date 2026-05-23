@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Shield, ShieldCheck, FileSearch, AlertTriangle, ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
 
 export const Route = createFileRoute("/login")({
   head: () => ({ meta: [{ title: "Sign in · Averonix" }] }),
@@ -17,15 +18,17 @@ function LoginPage() {
 
   return (
     <div className="min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-[#FCFAFF]">
-      {/* Left brand panel */}
-      <div className="relative hidden lg:flex flex-col justify-between p-12 text-white overflow-hidden"
-        style={{ background: "radial-gradient(120% 80% at 20% 0%, #2A0F3E 0%, #160B22 45%, #0D0614 100%)" }}>
-        <div className="absolute -top-32 -right-32 h-96 w-96 rounded-full bg-[#C560CC]/30 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-[#9B35A3]/20 blur-3xl" />
+      <div
+        className="relative hidden lg:flex flex-col justify-between p-12 text-white overflow-hidden"
+        style={{ background: "radial-gradient(120% 80% at 20% 0%, #2A0F3E 0%, #160B22 45%, #0D0614 100%)" }}
+      >
+        <div className="absolute -top-32 -right-32 h-96 w-96 rounded-full bg-[#C560CC]/25 blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-[#9B35A3]/15 blur-3xl pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-48 w-48 rounded-full bg-[#C560CC]/8 blur-2xl pointer-events-none" />
 
         <div className="relative">
           <div className="flex items-center gap-2.5">
-            <div className="h-9 w-9 rounded-lg bg-gradient-to-br from-[#C560CC] to-[#9B35A3] flex items-center justify-center">
+            <div className="h-9 w-9 rounded-lg bg-gradient-to-br from-[#C560CC] to-[#9B35A3] flex items-center justify-center shadow-lg shadow-[#C560CC]/30">
               <Shield className="h-5 w-5" />
             </div>
             <span className="text-xl font-semibold tracking-tight">Averonix</span>
@@ -37,31 +40,35 @@ function LoginPage() {
             <h1 className="text-4xl font-semibold tracking-tight leading-tight">
               Compliance readiness,<br />simplified.
             </h1>
-            <p className="mt-4 text-sm text-white/70 max-w-md leading-relaxed">
-              Track frameworks, controls, vendors, risks, gaps and remediation work from one clean workspace.
+            <p className="mt-4 text-sm text-white/60 max-w-md leading-relaxed">
+              Track frameworks, controls, evidence gaps, risks, tasks, and reports from one workspace.
             </p>
           </div>
 
           <div className="grid grid-cols-3 gap-3 max-w-lg">
             {[
-              { icon: ShieldCheck, label: "Framework readiness" },
-              { icon: AlertTriangle, label: "Vendor risk visibility" },
-              { icon: FileSearch, label: "Evidence gap tracking" },
+              { icon: ShieldCheck,   label: "Framework readiness"    },
+              { icon: AlertTriangle, label: "Evidence visibility"     },
+              { icon: FileSearch,    label: "Remediation tracking"    },
             ].map((c) => (
-              <div key={c.label} className="rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm p-4">
+              <div key={c.label} className="rounded-xl border border-white/10 bg-white/5 p-4 hover:bg-white/8 transition-colors">
                 <c.icon className="h-4 w-4 text-[#E8AEEF] mb-3" />
-                <div className="text-xs font-medium leading-snug">{c.label}</div>
+                <div className="text-xs font-medium leading-snug text-white/90">{c.label}</div>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="relative text-[11px] text-white/40">© Averonix · Demo workspace</div>
+        <div className="relative text-[11px] text-white/30">© Averonix</div>
       </div>
 
-      {/* Right login */}
       <div className="flex items-center justify-center p-6 lg:p-12">
-        <div className="w-full max-w-sm space-y-5">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45 }}
+          className="w-full max-w-sm space-y-5"
+        >
           <div>
             <h2 className="text-2xl font-semibold tracking-tight">Welcome back</h2>
             <p className="mt-1 text-sm text-muted-foreground">Sign in to your Averonix workspace.</p>
@@ -76,7 +83,8 @@ function LoginPage() {
               <Input value={email} onChange={(e) => setEmail(e.target.value)} type="email" />
             </div>
             <div className="space-y-1.5">
-              <div className="flex justify-between"><Label className="text-xs">Password</Label>
+              <div className="flex justify-between">
+                <Label className="text-xs">Password</Label>
                 <a className="text-[11px] text-[var(--primary)] hover:underline" href="#">Forgot?</a>
               </div>
               <Input value={password} onChange={(e) => setPassword(e.target.value)} type="password" />
@@ -88,25 +96,29 @@ function LoginPage() {
               <div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border" /></div>
               <span className="relative bg-card px-2 text-[10px] uppercase tracking-wider text-muted-foreground">or</span>
             </div>
-            <Button type="button" variant="outline" className="w-full" onClick={() => navigate({ to: "/onboarding" })}>
-              Continue with demo account
+            <Button
+              type="button"
+              variant="outline"
+              className="w-full"
+              onClick={() => navigate({ to: "/onboarding" })}
+            >
+              Explore workspace
             </Button>
             <div className="text-center text-xs text-muted-foreground">
-              No account?{" "}
-              <Link to="/request-demo" className="font-medium text-[var(--primary)] hover:underline">Request a demo</Link>
+              New to Averonix?{" "}
+              <Link to="/request-demo" className="font-medium text-[var(--primary)] hover:underline">Request access</Link>
             </div>
           </form>
 
-          {/* Mini preview */}
           <div className="rounded-xl border border-border bg-card p-4">
-            <div className="text-[10px] uppercase tracking-wider text-muted-foreground mb-3">Workspace preview</div>
+            <div className="text-[10px] uppercase tracking-wider text-muted-foreground mb-3">Workspace overview</div>
             <div className="grid grid-cols-3 gap-3">
               <Stat label="Readiness" value="58%" />
               <Stat label="Open gaps" value="42" />
               <Stat label="Evidence" value="63%" />
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </div>
   );

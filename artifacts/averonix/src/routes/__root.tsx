@@ -47,7 +47,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const isAuthRoute = ["/login", "/request-demo", "/demo-ready", "/onboarding"].some(
+  const isAuthRoute = ["/login", "/request-demo", "/demo-ready", "/onboarding", "/preview-website"].some(
     (p) => pathname === p || pathname.startsWith(p + "/"),
   );
 
