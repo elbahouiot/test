@@ -35,12 +35,12 @@ export function Home() {
                     Request Demo
                   </Button>
                 </Link>
-                <Link href="/product">
+                <a href="/">
                   <Button size="lg" variant="outline" className="h-14 px-8 text-base rounded-full font-medium group">
                     View product preview
                     <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Button>
-                </Link>
+                </a>
               </div>
             </motion.div>
             
@@ -211,11 +211,11 @@ export function Home() {
                 Request Demo
               </Button>
             </Link>
-            <Link href="/product">
+            <a href="/">
               <Button size="lg" variant="outline" className="h-14 px-8 text-base rounded-full bg-background font-medium">
                 View product preview
               </Button>
-            </Link>
+            </a>
           </div>
         </div>
       </section>

@@ -102,8 +102,9 @@ export function Sidebar() {
         </NavSection>
       </nav>
 
-      <div className="border-t border-[var(--sidebar-border)] p-3 text-[11px] text-[#7A6E8A]">
-        Averonix v1.0 · Demo
+      <div className="border-t border-[var(--sidebar-border)] p-3 text-[11px] text-[#7A6E8A] flex items-center justify-between">
+        <span>Averonix v1.0 · Demo</span>
+        <a href="/averonix-marketing/" className="hover:text-[#C560CC] transition-colors">← Website</a>
       </div>
     </aside>
   );

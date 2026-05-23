@@ -57,9 +57,9 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <Link href="/login" className="text-sm font-medium text-muted-foreground hover:text-foreground hidden sm:block">
+          <a href="/login" className="text-sm font-medium text-muted-foreground hover:text-foreground hidden sm:block">
             Login
-          </Link>
+          </a>
           <Link href="/request-demo">
             <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium rounded-full px-6">
               Request Demo
