@@ -1,0 +1,156 @@
+Create the public marketing website for Averonix.ma.
+
+This is not the dashboard.
+This is not a login page.
+This is not a payment page.
+This is the official public product website for Averonix.
+
+Goal:
+Build a premium SaaS marketing website that explains what Averonix is, what problem it solves, how the product works, and why companies should request a demo.
+
+Product:
+Averonix is a cybersecurity compliance readiness platform for SMEs.
+It helps organizations assess ISO 2701 readiness, track controls, identify evidence gaps, manage risks, create remediation tasks, and generate readiness reports.
+
+Important:
+- Do not build payment pages.
+- Do not build checkout.
+- Do not focus on login.
+- Login can exist only as a small navbar link.
+- The main CTA should be Request Demo.
+- The website should feel premium, trustworthy, and B2B SaaS.
+- Use the Averonix identity.
+
+Brand:
+- Product: Averonix
+- Domain: Averonix.ma
+- Primary color: #C560CC
+- Dark purple / black accents
+- Clean white background
+- Premium compliance SaaS style
+- Simple, serious, modern
+- Do not copy Vanta directly
+- Do not use childish illustrations
+- Do not overload the page
+
+Website pages:
+1. Home
+2. Product
+3. Solutions
+4. Frameworks
+5. How it works
+6. About
+7. Request Demo
+
+Navbar:
+- Product
+- Solutions
+- Frameworks
+- How it works
+- About
+- Request demo button
+- Login link
+
+Home page structure:
+
+1. Hero section
+Headline:
+Compliance readiness, simplified for modern teams.
+
+Subtitle:
+Averonix helps teams assess framework readiness, track controls, identify evidence gaps, manage risks, and turn compliance work into clear remediation tasks.
+
+CTA buttons:
+- Request demo
+- View product preview
+
+Right side:
+Use an animated real dashboard preview if available.
+It should show the actual Averonix product workflow:
+Assessment → Controls → Gaps → Tasks → Reports.
+
+2. Problem section
+Title:
+Compliance work is still too fragmented.
+
+Cards:
+- Readiness is unclear
+- Evidence is scattered
+- Risks and tasks are hard to track
+
+3. Product workflow section
+Title:
+From assessment to action.
+
+Show this workflow:
+Assessment answers
+→ Control scores
+→ Evidence gaps
+→ Remediation tasks
+→ Readiness reports
+
+4. Features section
+Cards:
+- ISO 27001 Assessment Engine
+- Control Readiness Tracking
+- Evidence Gap Detection
+- Risk Register
+- Remediation Tasks
+- Readiness Reports
+
+5. Frameworks section
+Show supported and planned frameworks:
+- ISO 27001
+- NIST CSF
+- GDPR
+- Moroccan Law 09-08
+- SOC 2
+- ISO 27701
+
+Text:
+Start with ISO 27001 and expand toward a multi-framework compliance program.
+
+6. How it works
+Steps:
+1. Select your framework
+2. Complete assessment questions
+3. Review generated controls
+4. Resolve gaps and tasks
+5. Export readiness reports
+
+7. Trust / positioning section
+Title:
+Built for teams preparing their first serious compliance program.
+
+Use calm, serious copy.
+Do not make unsupported claims like certified, official, or ISO-approved.
+
+8. Final CTA
+Title:
+Build your compliance command center with Averonix.
+
+Buttons:
+- Request demo
+- View product preview
+
+Footer:
+- Averonix
+- Product
+- Frameworks
+- Request Demo
+- Contact
+- © Averonix
+
+Design rules:
+- Keep it clean and spacious.
+- Use #C560CC only as the main accent.
+- Use soft purple backgrounds only where needed.
+- Use dark sections sparingly.
+- The website must look related to the dashboard, but not identical.
+- Do not add payment or pricing checkout.
+- Do not add fake testimonials unless provided.
+- Do not claim official ISO certification or partnership.
+- Keep language professional and realistic.
+
+Final result:
+A premium public marketing website for Averonix.ma focused on explaining the product and getting users to request a demo.
